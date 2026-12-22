@@ -3,6 +3,9 @@
     - title: "Silent Arbitration: How Large Language Models Resolve Co-Authoritative Conflicting Instructions"
       authors: "Sihyeon Lee, Jiwoo Kum, Jihun Song, <u>Kyojun Choo</u>, Chanwoo Kim, Chanjun Park<sup>†</sup>"
       venue: EACL 2027-Findings
+    - title: "BenchPress: Evaluation Planning with Cognitive-Ability Tags Aligned to LLM Benchmark Score Patterns"
+      authors: "Giyoon Jang, Seonghyeon Cho, DOYUN KIM, Minsoo Song, <u>Kyojun Choo</u>, Jihun Song, Chailin Nam, Chanjun Park"
+      venue: EACL 2027 Demo Submission
     - title: "Structured but Silent: Probing Capability Requirements in LLM Hidden States"
       authors: "<u>Kyojun Choo</u>, Minsoo Song, Yunju Kang, Chanjun Park<sup>†</sup>"
       venue: AACL-IJCNLP 2026-Findings
